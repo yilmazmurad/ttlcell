@@ -1,0 +1,17 @@
+[package]
+name = "ttlcell"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Runtime-agnostic async TTL cell: single-flight refresh, refresh-ahead, stale-if-error and error backoff for one expiring value (tokens, configs, JWKS)."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/yilmazmurad/ttlcell"
+readme = "README.md"
+keywords = ["async", "cache", "ttl", "singleflight", "refresh"]
+categories = ["asynchronous", "caching", "concurrency"]
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+futures = { version = "0.3", features = ["thread-pool"] }
